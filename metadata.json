@@ -1,0 +1,6 @@
+{
+  "name": "USKO Edit",
+  "description": "Mobile touch video & photo editor with multi-track timeline, multilingual typography, real-time filters, and live export frame preview.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
